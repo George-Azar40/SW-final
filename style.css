@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f6fa;
+}
+
+header {
+    background: #0d6efd;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.instructions {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stats span {
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.green { background:#2ecc71; }
+.orange { background:#f39c12; }
+.red { background:#e74c3c; }
+
+.parking {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.spot {
+    padding: 15px;
+    border-radius: 15px;
+    color: white;
+}
+
+.free { background:#2ecc71; }
+.reserved { background:#f39c12; }
+.busy { background:#e74c3c; }
+
+.buttons {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+button {
+    flex:1;
+    border:none;
+    border-radius:8px;
+    padding:8px;
+    cursor:pointer;
+}
+
+.use { background:#1abc9c;color:white; }
+.reserve { background:#f1c40f; }
+.use-res { background:#3498db;color:white; }
+
+.admin-box {
+    background: rgba(255,255,255,0.25);
+    padding: 8px;
+    border-radius: 8px;
+    margin-top: 10px;
+}

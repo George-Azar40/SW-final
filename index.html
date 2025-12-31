@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🚗 Smart Parking Garage</h1>
+    <select id="role">
+        <option value="user">User</option>
+        <option value="admin">Admin</option>
+    </select>
+</header>
+
+<section class="instructions">
+    <h2>📌 Instructions</h2>
+    <ul>
+        <li>🟢 Free – Available parking</li>
+        <li>🟠 Reserved – Reserved with password</li>
+        <li>🔴 Busy – Currently in use</li>
+        <li>🔒 Reservation is paid once based on duration</li>
+        <li>⏱️ No extra cost during reserved time</li>
+        <li>⚠️ After reservation time ends → $0.01 / second</li>
+        <li>👮 Admin can view & edit passwords</li>
+    </ul>
+</section>
+
+<section class="stats">
+    <span class="green">Free: <b id="free">0</b></span>
+    <span class="orange">Reserved: <b id="reserved">0</b></span>
+    <span class="red">Busy: <b id="busy">0</b></span>
+</section>
+
+<section id="parking" class="parking"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
